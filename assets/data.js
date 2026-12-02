@@ -187,6 +187,16 @@ const DATA = {
   ],
 
   /* --------------------------------------------------------------------- */
+  /*  GALLERY (foto del locale)                                             */
+  /*  Immagini in assets/. Sostituisci i file o aggiungi righe qui.         */
+  /* --------------------------------------------------------------------- */
+  gallery: [
+    { src: "assets/amb-1.webp", alt: "Tavolo imbandito nella sala in tufo di Vintage 74" },
+    { src: "assets/amb-2.webp", alt: "La sala grande con le volte in tufo, pronta per un evento" },
+    { src: "assets/amb-3.webp", alt: "Dettagli e atmosfera di Vintage 74" }
+  ],
+
+  /* --------------------------------------------------------------------- */
   /*  ABOUT (storia breve)                                                  */
   /* --------------------------------------------------------------------- */
   about: {

@@ -105,6 +105,12 @@
 
   <!-- HERO -->
   <section class="hero">
+    <video class="hero__bg" autoplay muted loop playsinline preload="metadata"
+           poster="assets/hero-video-poster.jpg" aria-hidden="true" tabindex="-1">
+      <source src="assets/hero-video.webm" type="video/webm">
+      <source src="assets/hero-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero__scrim" aria-hidden="true"></div>
     <div class="container">
       <img class="hero__logo" src="assets/logo-512.webp" width="128" height="128"
            alt="Vintage 74 — La Dolce Vita" fetchpriority="high">
@@ -175,6 +181,7 @@
       <p class="eyebrow">Il locale</p>
       <h2 class="section-title" id="about-title"></h2>
       <div id="about-body"></div>
+      <div class="gallery" id="gallery"></div>
     </div>
   </section>
 

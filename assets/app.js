@@ -147,6 +147,15 @@
       <article class="exp"><h3>${esc(e.title)}</h3><p>${esc(e.desc)}</p></article>`).join("");
   }
 
+  /* ---------- gallery ---------- */
+  function renderGallery() {
+    const wrap = $("#gallery");
+    if (!wrap || !D.gallery) return;
+    wrap.innerHTML = D.gallery.map(g =>
+      `<a href="${g.src}" target="_blank" rel="noopener"><img src="${g.src}" alt="${esc(g.alt || "")}" loading="lazy" decoding="async"></a>`
+    ).join("");
+  }
+
   /* ---------- about ---------- */
   function renderAbout() {
     const t = $("#about-title"); if (t) t.textContent = D.about.title;
@@ -262,6 +271,7 @@
     renderFormule();
     renderMenu();
     renderExperience();
+    renderGallery();
     renderAbout();
     initBooking();
     initNav();
